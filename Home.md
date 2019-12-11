@@ -1,4 +1,4 @@
 Introduction
 ------------
 
-[a link](#Home)
+[a link](#https://github.com/murrows/Transmission-Planning-Report/wiki/Introduction)
